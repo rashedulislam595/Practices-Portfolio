@@ -1,7 +1,8 @@
 *{
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    
 }
 
 /* shearing style section */
@@ -36,6 +37,9 @@ nav .logo{
 header{
     background-color: #FFF8F3;
     padding-top:50px ;
+    background: url(../images/developer.png), url(../images/header_bg.png),#FFF8F3;
+    background-position: bottom  left, bottom right;
+    background-repeat: no-repeat;
 }
 nav{
   width: 71%;
@@ -56,4 +60,43 @@ nav .menu a{
   text-decoration: none;
   color: #474747;
   font-size: 20px;
+}
+.benner-image img{
+  width: 650px;
+  vertical-align: middle;
+}
+
+#benner{
+  /* border: 1px solid red; */
+  margin: 46px 38px 0px 230px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 676px;
+  
+}
+.benner-content{
+  max-width: 585px;
+
+}
+
+#benner .benner-content h3{
+  color: #474747;
+  font-size: 45px;
+  font-weight: 600px;
+  margin-bottom: 5px;
+}
+
+#benner .benner-content h1{
+  color: #181818;
+  font-size: 70px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+#benner .benner-content p{
+  color: #757575;
+  font-size: 18px;
+  line-height: 30px;
+  margin-bottom: 30px;
 }
