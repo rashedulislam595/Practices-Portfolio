@@ -46,6 +46,10 @@ nav .logo{
   margin-bottom: 30px;
 }
 
+.text-center{
+  text-align: center;
+}
+
 /* main style section */
 header{
     background-color: #FFF8F3;
@@ -107,7 +111,7 @@ nav .menu a{
   margin-bottom: 20px;
 }
 
-.about{
+.about,.skil, .resume, footer{
   margin-top: 130px;
 }
 
@@ -135,11 +139,9 @@ nav .menu a{
   font-size: 20px;
 }
 
-.skil{
-  margin-top: 130px;
-}
 
-.skil .skil-conteiner{
+
+.skil-conteiner , .resume-container{
   width: 71%;
   max-width: 1440px;
   margin: 0 auto;
@@ -176,8 +178,89 @@ nav .menu a{
   margin-bottom: 20px;
 }
 
-.card p{
+.card p , .card-text {
   color:#757575;
   font-size: 16px;
   line-height: 28px;
+}
+
+.resume-container .resume-heading{
+  text-align: center;
+  margin-bottom: 113px;
+}
+
+.resume-container .contain-resume{
+  display: flex;
+  gap: 71px;
+  margin-bottom: 30px;
+}
+
+.resume-container .contain-resume h3{
+  color: #474747;
+  font-size: 30px;
+}
+.resume-container .contain-resume .resume-card{
+  width: 511px;
+  margin: 30px 0px;
+
+}
+
+.resume-card .card-title{
+  color: #474747;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.resume-card .card-info{
+  color: #757575;
+  font-size: 20px;
+  font-weight: 700px;
+  margin-bottom: 20px;
+}
+
+hr{
+  width: 568px;
+}
+
+.footer-container{
+  width: 71%;
+  max-width: 1440px;
+  margin: 0 auto;
+  /* border: 1px solid; */
+  background-color: #FFF8F3;
+  padding: 130px 0px;
+  display: flex;
+}
+
+.footer-contact{
+  max-width: 568px;
+  margin-right: 117px;
+}
+
+.footer-container h2{
+  font-size: 35px;
+  color: #181818;
+  margin-bottom: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-container p{
+  color:#757575;
+  font-size: 16px;
+  line-height: 28px;
+  margin-bottom: 30px;
+}
+
+.footer-container .icons a{
+  margin-right: 26px;
+}
+
+form input[type="text"], form textarea{
+  width: 461px;
+  font-size: 16px;
+  line-height: 28px;
+  padding: 18px 30px ;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 24px;
 }
