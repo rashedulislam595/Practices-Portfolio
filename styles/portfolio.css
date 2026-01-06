@@ -4,11 +4,56 @@
     box-sizing: border-box;
 }
 
+/* shearing style section */
 .font-open-sans{
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
 }
 
+nav .logo{
+  font-size: 45px;
+  font-weight:900px ;
+  color: #181818;
+}
+
+.shear-color{
+  color: #FD6E0A;
+}
+
+.btn{
+  background-color: #FD6E0A;
+  padding: 18px 29px;
+  /* width: 150px; */
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #FFFFFF;
+}
+
+
+/* main style section */
 header{
     background-color: #FFF8F3;
+    padding-top:50px ;
+}
+nav{
+  width: 71%;
+  max-width: 1140px;
+  margin: 0px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .menu{
+  display: flex;
+  gap: 51px;
+  list-style: none;
+  align-items: center;
+}
+nav .menu a{
+  text-decoration: none;
+  color: #474747;
+  font-size: 20px;
 }
